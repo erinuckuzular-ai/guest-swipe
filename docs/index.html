@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guest Swipe</title>
+<meta name="theme-color" content="#330206">
+<style>
+:root{--red:#F44646;--peach:#F598A1;--yellow:#FFD66D;--sky:#77C9E5;--choc:#330206;--off:#F2F0EC}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--choc);color:var(--off);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overscroll-behavior:none}
+body{display:flex;flex-direction:column;min-height:100dvh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+h1,h2{margin:0;line-height:1.05;letter-spacing:-.02em}
+button{font:inherit;cursor:pointer;border:0}
+button:focus-visible,input:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.screen{display:none;flex:1;flex-direction:column;width:100%;max-width:520px;margin:0 auto;padding:20px}
+.screen.on{display:flex}
+/* start */
+#start{justify-content:center;gap:18px}
+#start h1{font-size:clamp(2.4rem,9vw,3.4rem)}
+#start p{margin:0;opacity:.8}
+.field{width:100%;padding:16px;border-radius:14px;border:2px solid transparent;background:var(--off);color:var(--choc);font-size:1.1rem}
+.btn{padding:16px 20px;border-radius:14px;font-weight:700;font-size:1.05rem;background:var(--yellow);color:var(--choc)}
+.btn.red{background:var(--red);color:var(--choc)}
+.btn.ghost{background:transparent;color:var(--off);border:2px solid rgba(242,240,236,.35)}
+.link{background:none;color:var(--off);opacity:.7;text-decoration:underline;padding:8px;font-size:.95rem;align-self:flex-start}
+.err{color:var(--peach);min-height:1.3em;margin:0}
+/* deck */
+.top{display:flex;justify-content:space-between;align-items:center;font-size:.95rem;opacity:.85;padding-bottom:12px}
+.bar{height:6px;background:rgba(242,240,236,.18);border-radius:3px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:var(--yellow);width:0;transition:width .25s}
+.deck{position:relative;flex:1;min-height:0}
+.card{position:absolute;inset:0;border-radius:24px;background:var(--off);color:var(--choc);overflow:hidden;display:flex;flex-direction:column;touch-action:pan-y;user-select:none;-webkit-user-select:none;box-shadow:0 12px 30px rgba(0,0,0,.35);will-change:transform}
+.card.under{transform:scale(.95) translateY(10px);opacity:.7;pointer-events:none}
+.photo{flex:1;min-height:0;background:var(--peach) center top/cover no-repeat;position:relative;display:grid;place-items:center}
+.photo span{font-size:5rem;font-weight:800;color:var(--choc);opacity:.5}
+.stamp{position:absolute;top:22px;padding:6px 14px;border:4px solid;border-radius:10px;font-weight:800;font-size:1.8rem;letter-spacing:.04em;opacity:0;transform:rotate(-12deg)}
+.stamp.yes{left:18px;color:#1d7a3c;border-color:#1d7a3c;background:rgba(242,240,236,.85)}
+.stamp.no{right:18px;color:#b3261e;border-color:#b3261e;background:rgba(242,240,236,.85);transform:rotate(12deg)}
+.info{padding:14px 18px 18px}
+.info h2{font-size:1.7rem}
+.ig{display:inline-block;margin:6px 0 4px;padding:3px 10px;border-radius:99px;background:var(--sky);font-weight:700;font-size:.85rem;color:var(--choc);text-decoration:none}
+.info p{margin:4px 0 0;font-size:1rem}
+.actions{display:flex;justify-content:center;gap:22px;padding-top:16px}
+.round{width:72px;height:72px;border-radius:50%;font-size:2rem;font-weight:800;color:var(--choc)}
+.round.n{background:var(--peach)}.round.y{background:var(--yellow)}
+.round.u{width:52px;height:52px;font-size:1.2rem;background:rgba(242,240,236,.18);color:var(--off);align-self:center}
+.hint{text-align:center;font-size:.8rem;opacity:.55;padding-top:8px;margin:0}
+/* done + master */
+#done{justify-content:center;text-align:center;gap:16px}
+#done h1{font-size:2.6rem}
+#master{gap:14px}
+#master h1{font-size:2rem}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:8px 14px;border-radius:99px;background:rgba(242,240,236,.14);color:var(--off);font-size:.9rem}
+.chip.on{background:var(--yellow);color:var(--choc);font-weight:700}
+.row{display:flex;gap:12px;align-items:center;padding:10px;border-radius:14px;background:rgba(242,240,236,.08)}
+.row img,.row .ph{width:52px;height:52px;border-radius:12px;object-fit:cover;object-position:top;background:var(--peach);flex:none;display:grid;place-items:center;color:var(--choc);font-weight:800}
+.row .t{flex:1;min-width:0}
+.row b{display:block}
+.row small{opacity:.7;display:block;overflow-wrap:anywhere}
+.score{font-weight:800;font-size:1.3rem;color:var(--yellow);min-width:2ch;text-align:right}
+.list{display:flex;flex-direction:column;gap:8px;overflow:auto;padding-bottom:30px}
+@media (min-width:700px){.screen{padding:32px 20px}.deck{max-height:680px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<section id="start" class="screen on">
+  <h1>Guest swipe</h1>
+  <p>Swipe right on the guests you'd love on the podcast, left on the ones you'd skip. Takes about five minutes.</p>
+  <label for="nm" style="font-weight:700">Your name</label>
+  <input id="nm" class="field" autocomplete="name" placeholder="Type your name" maxlength="40">
+  <p id="startErr" class="err" role="alert"></p>
+  <button id="go" class="btn">Start swiping</button>
+  <button id="toMaster" class="link">Master sign-in</button>
+</section>
+
+<section id="swipe" class="screen">
+  <div class="top"><span id="who"></span><span id="count"></span></div>
+  <div class="bar"><i id="prog"></i></div>
+  <div class="deck" id="deck"></div>
+  <div class="actions">
+    <button class="round n" id="bNo" aria-label="Skip this guest">✕</button>
+    <button class="round u" id="bUndo" aria-label="Undo last swipe">↶</button>
+    <button class="round y" id="bYes" aria-label="Yes to this guest">♥</button>
+  </div>
+  <p class="hint">Drag the card, tap the buttons, or use the arrow keys</p>
+</section>
+
+<section id="done" class="screen">
+  <h1>That's everyone!</h1>
+  <p id="doneMsg"></p>
+  <button id="review" class="btn ghost">Change my picks</button>
+  <button id="other" class="link" style="align-self:center">Someone else swiping on this device</button>
+</section>
+
+<section id="master" class="screen">
+  <h1>Master view</h1>
+  <p id="mMeta" style="margin:0;opacity:.75"></p>
+  <div class="tabs" id="tabs"></div>
+  <div class="list" id="mlist"></div>
+  <button id="mOut" class="link">Sign out</button>
+</section>
+
+<section id="mlogin" class="screen">
+  <div style="margin:auto 0;display:flex;flex-direction:column;gap:14px">
+    <h1 style="font-size:2rem">Master sign-in</h1>
+    <input id="code" class="field" type="password" placeholder="Master code" autocomplete="off">
+    <p id="mErr" class="err" role="alert"></p>
+    <button id="mGo" class="btn red">See the results</button>
+    <button id="mBack" class="link">Back</button>
+  </div>
+</section>
+
+<script>
+const API = 'https://guest-swipe.erinuckuzular.workers.dev';
+const $ = id => document.getElementById(id);
+const show = id => { document.querySelectorAll('.screen').forEach(s => s.classList.toggle('on', s.id === id)); };
+let guests = [], voter = '', picks = {}, history = [];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => n == null ? null : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace(/\.0$/, '') + 'M' : n >= 1e3 ? Math.round(n / 1e3) + 'K' : String(n);
+const ls = { get(k){ try { return localStorage.getItem(k); } catch { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch {} } };
+
+// shuffle once per voter so everyone doesn't vote on the same ones first
+function seeded(seed){ let h = 2166136261; for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => (h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0) / 4294967296; }
+function order(name){ const r = seeded(name.toLowerCase()), a = guests.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+let queue = [];
+let saveTimer = null, saving = false;
+function save(){ clearTimeout(saveTimer); saveTimer = setTimeout(push, 400); }
+async function push(){
+  ls.set('gs:' + voter.toLowerCase(), JSON.stringify(picks));
+  try { await fetch(API + '/api/save', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ voter, picks }) }); }
+  catch { /* offline: stays in this browser, saved again on the next swipe */ }
+}
+
+async function start(){
+  const name = $('nm').value.trim();
+  if (!name) { $('startErr').textContent = 'Please type your name first.'; return; }
+  $('startErr').textContent = ''; $('go').disabled = true; $('go').textContent = 'Loading…';
+  voter = name; picks = {};
+  try { picks = JSON.parse(ls.get('gs:' + name.toLowerCase()) || '{}'); } catch {}
+  try { const r = await fetch(API + '/api/mine?voter=' + encodeURIComponent(name)); const j = await r.json(); picks = { ...picks, ...(j.picks || {}) }; } catch {}
+  ls.set('gs:last', name);
+  $('go').disabled = false; $('go').textContent = 'Start swiping';
+  queue = order(name).filter(g => picks[g.slug] === undefined);
+  history = [];
+  $('who').textContent = name;
+  show('swipe'); render();
+}
+
+function render(){
+  const total = guests.length, done = total - queue.length;
+  $('count').textContent = done + ' / ' + total;
+  $('prog').style.width = (done / total * 100) + '%';
+  $('bUndo').style.visibility = history.length ? 'visible' : 'hidden';
+  const deck = $('deck'); deck.innerHTML = '';
+  if (!queue.length) return finish();
+  if (queue[1]) { const u = card(queue[1]); u.classList.add('under'); deck.appendChild(u); }
+  deck.appendChild(card(queue[0]));
+  const cards = deck.children;
+  attachDrag(cards[cards.length - 1]);
+}
+
+function card(g){
+  const el = document.createElement('div'); el.className = 'card';
+  const initials = g.name.split(/\s+/).map(w => w[0]).slice(0, 2).join('');
+  const fol = fmt(g.followers);
+  el.innerHTML = `<div class="photo"${g.image ? ` style="background-image:url('${esc(g.image)}')"` : ''}>${g.image ? '' : `<span>${esc(initials)}</span>`}<div class="stamp yes">YES</div><div class="stamp no">NOPE</div></div>
+  <div class="info"><h2>${esc(g.name)}</h2>${g.instagram ? `<a class="ig" href="https://instagram.com/${esc(g.instagram)}" target="_blank" rel="noopener">@${esc(g.instagram)}${fol ? ' · ' + fol : ''}</a>` : ''}<p>${esc(g.bio)}</p></div>`;
+  return el;
+}
+
+function attachDrag(el){
+  let sx = 0, dx = 0, drag = false, id = null;
+  const yes = el.querySelector('.stamp.yes'), no = el.querySelector('.stamp.no');
+  el.addEventListener('pointerdown', e => { if (e.target.closest('a')) return; drag = true; sx = e.clientX; id = e.pointerId; el.setPointerCapture(id); el.style.transition = 'none'; });
+  el.addEventListener('pointermove', e => { if (!drag) return; dx = e.clientX - sx; el.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`; yes.style.opacity = Math.min(1, Math.max(0, dx / 100)); no.style.opacity = Math.min(1, Math.max(0, -dx / 100)); });
+  const end = () => { if (!drag) return; drag = false; if (Math.abs(dx) > 90) decide(dx > 0 ? 1 : 0, true); else { el.style.transition = 'transform .2s'; el.style.transform = ''; yes.style.opacity = no.style.opacity = 0; } dx = 0; };
+  el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end);
+}
+
+function decide(v, fromDrag){
+  const g = queue[0]; if (!g) return;
+  const top = $('deck').lastElementChild;
+  const out = v ? 1 : -1;
+  if (top) { top.style.transition = 'transform .25s, opacity .25s'; top.style.transform = `translateX(${out * 520}px) rotate(${out * 22}deg)`; top.style.opacity = 0; top.style.pointerEvents = 'none'; }
+  picks[g.slug] = v; history.push(g); queue.shift(); save();
+  setTimeout(render, 220);
+}
+function undo(){
+  const g = history.pop(); if (!g) return;
+  delete picks[g.slug]; queue.unshift(g); save(); render();
+}
+function finish(){
+  const yes = Object.values(picks).filter(v => v === 1).length;
+  $('doneMsg').textContent = `Thanks ${voter}! You picked ${yes} guest${yes === 1 ? '' : 's'}. Your choices are saved.`;
+  show('done');
+}
+
+$('go').onclick = start;
+$('nm').addEventListener('keydown', e => { if (e.key === 'Enter') start(); });
+$('bYes').onclick = () => decide(1); $('bNo').onclick = () => decide(0); $('bUndo').onclick = undo;
+document.addEventListener('keydown', e => {
+  if (!$('swipe').classList.contains('on')) return;
+  if (e.key === 'ArrowRight') decide(1); else if (e.key === 'ArrowLeft') decide(0); else if (e.key === 'Backspace' || e.key === 'z') undo();
+});
+$('review').onclick = () => { queue = order(voter); history = []; show('swipe'); render(); };
+$('other').onclick = () => { $('nm').value = ''; show('start'); };
+
+/* master */
+let results = null, seg = 'All';
+$('toMaster').onclick = () => { $('mErr').textContent = ''; show('mlogin'); $('code').focus(); };
+$('mBack').onclick = () => show('start');
+$('mGo').onclick = loadMaster; $('code').addEventListener('keydown', e => { if (e.key === 'Enter') loadMaster(); });
+async function loadMaster(){
+  $('mErr').textContent = '';
+  try {
+    const r = await fetch(API + '/api/results', { headers: { 'x-master': $('code').value.trim() } });
+    if (r.status === 401) { $('mErr').textContent = 'That code isn\'t right.'; return; }
+    results = (await r.json()).voters || []; seg = 'All'; show('master'); drawMaster();
+  } catch { $('mErr').textContent = 'Couldn\'t reach the server. Check your connection.'; }
+}
+$('mOut').onclick = () => { results = null; $('code').value = ''; show('start'); };
+function drawMaster(){
+  const names = results.map(v => v.name).sort((a, b) => a.localeCompare(b));
+  $('tabs').innerHTML = ['All', ...names].map(n => `<button class="chip${n === seg ? ' on' : ''}" data-n="${esc(n)}">${esc(n)}</button>`).join('');
+  $('tabs').querySelectorAll('button').forEach(b => b.onclick = () => { seg = b.dataset.n; drawMaster(); });
+  const use = seg === 'All' ? results : results.filter(v => v.name === seg);
+  $('mMeta').textContent = `${results.length} ${results.length === 1 ? 'person has' : 'people have'} voted` + (seg === 'All' ? '' : ` · showing ${seg}`);
+  const rows = guests.map(g => {
+    const likers = use.filter(v => v.picks[g.slug] === 1).map(v => v.name);
+    const nopers = use.filter(v => v.picks[g.slug] === 0).length;
+    return { g, likers, nopers };
+  }).filter(r => seg === 'All' ? r.likers.length + r.nopers > 0 : r.likers.length > 0)
+    .sort((a, b) => b.likers.length - a.likers.length || a.nopers - b.nopers || a.g.name.localeCompare(b.g.name));
+  $('mlist').innerHTML = rows.length ? rows.map(({ g, likers, nopers }) => `<div class="row">${g.image ? `<img src="${esc(g.image)}" alt="">` : `<div class="ph">${esc(g.name[0])}</div>`}<div class="t"><b>${esc(g.name)}</b><small>${likers.length ? 'Yes: ' + esc(likers.join(', ')) : 'No yeses yet'}${seg === 'All' && nopers ? ' · ' + nopers + ' no' : ''}</small></div><div class="score">${likers.length}</div></div>`).join('') : '<p style="opacity:.7">No votes yet.</p>';
+}
+
+fetch('guests.json').then(r => r.json()).then(g => { guests = g; const last = ls.get('gs:last'); if (last) $('nm').value = last; })
+  .catch(() => { $('startErr').textContent = 'Couldn\'t load the guest list. Refresh to try again.'; });
+</script>
+</body>
+</html>

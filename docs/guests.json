@@ -1,0 +1,1010 @@
+[
+ {
+  "name": "Rhett & Link",
+  "slug": "rhett-and-link",
+  "bio": "Rhett McLaughlin and Link Neal, childhood friends behind YouTube's Good Mythical Morning and the Mythical Entertainment company.",
+  "instagram": "mythical",
+  "followers": 4200000,
+  "image": "img/rhett-and-link.jpg"
+ },
+ {
+  "name": "Anthony Padilla",
+  "slug": "anthony-padilla",
+  "bio": "Co-founder of Smosh who left in 2017 and now runs a YouTube channel of long-form interviews and documentary-style videos.",
+  "instagram": "anthonypadilla",
+  "followers": 3300000,
+  "image": "img/anthony-padilla.jpg"
+ },
+ {
+  "name": "iJustine",
+  "slug": "ijustine",
+  "bio": "Justine Ezarik, one of YouTube's longest-running tech and lifestyle creators, known for gadget reviews, vlogs and gaming.",
+  "instagram": "ijustine",
+  "followers": 1600000,
+  "image": "img/ijustine.jpg"
+ },
+ {
+  "name": "Liza Koshy",
+  "slug": "liza-koshy",
+  "bio": "Former Vine star turned YouTuber and actor, known for comedy sketches, hosting and the Netflix series Liza on Demand.",
+  "instagram": "lizakoshy",
+  "followers": 18700000,
+  "image": "img/liza-koshy.jpg"
+ },
+ {
+  "name": "Quenlin Blackwell",
+  "slug": "quenlin-blackwell",
+  "bio": "Internet personality and TikTok creator known for comedy sketches, vlogs and her YouTube and podcast work.",
+  "instagram": "quenblackwell",
+  "followers": 4300000,
+  "image": "img/quenlin-blackwell.jpg"
+ },
+ {
+  "name": "Tana Mongeau",
+  "slug": "tana-mongeau",
+  "bio": "YouTuber and podcaster famous for storytime videos, the 2018 TanaCon event and her podcast Cancelled.",
+  "instagram": "tanamongeau",
+  "followers": 5400000,
+  "image": "img/tana-mongeau.jpg"
+ },
+ {
+  "name": "Emma Chamberlain",
+  "slug": "emma-chamberlain",
+  "bio": "YouTuber turned entrepreneur, founder of Chamberlain Coffee and host of the Anything Goes podcast.",
+  "instagram": "emmachamberlain",
+  "followers": 14000000,
+  "image": "img/emma-chamberlain.jpg"
+ },
+ {
+  "name": "Pokimane",
+  "slug": "pokimane",
+  "bio": "Imane Anys, Moroccan-Canadian Twitch streamer and content creator, one of the most followed women on the platform.",
+  "instagram": "imane",
+  "followers": 5800000,
+  "image": "img/pokimane.jpg"
+ },
+ {
+  "name": "Emma Grede",
+  "slug": "emma-grede",
+  "bio": "British-born entrepreneur, co-founder of Skims and Good American and host of the Dividing the Pie podcast.",
+  "instagram": "emmagrede",
+  "followers": 1700000,
+  "image": "img/emma-grede.jpg"
+ },
+ {
+  "name": "JoJo Siwa",
+  "slug": "jojo-siwa",
+  "bio": "Dancer, singer and YouTuber who rose via Dance Moms and became a children's entertainment star known for bows and glitter.",
+  "instagram": "itsjojosiwa",
+  "followers": 10800000,
+  "image": "img/jojo-siwa.jpg"
+ },
+ {
+  "name": "Charli D'Amelio",
+  "slug": "charli-damelio",
+  "bio": "Dancer and former most-followed TikToker, also known for reality series The D'Amelio Show and Dancing with the Stars.",
+  "instagram": "charlidamelio",
+  "followers": 40000000,
+  "image": "img/charli-damelio.jpg"
+ },
+ {
+  "name": "Addison Rae",
+  "slug": "addison-rae",
+  "bio": "TikTok star turned actor and pop singer, known for dance videos, the film He's All That and her 2025 debut album.",
+  "instagram": "addisonraee",
+  "followers": 33300000,
+  "image": "img/addison-rae.jpg"
+ },
+ {
+  "name": "Tracee Ellis Ross",
+  "slug": "tracee-ellis-ross",
+  "bio": "Emmy-nominated actor best known for Girlfriends and black-ish, and founder of the Pattern Beauty haircare brand.",
+  "instagram": "traceeellisross",
+  "followers": 11400000,
+  "image": "img/tracee-ellis-ross.jpg"
+ },
+ {
+  "name": "Joshua Weissman",
+  "slug": "joshua-weissman",
+  "bio": "YouTube chef and cookbook author known for making restaurant and fast-food favourites from scratch.",
+  "instagram": "joshuaweissman",
+  "followers": 2400000,
+  "image": null
+ },
+ {
+  "name": "Mel Robbins",
+  "slug": "mel-robbins",
+  "bio": "US author, motivational speaker and podcaster behind The Mel Robbins Podcast and the 5 Second Rule.",
+  "instagram": "melrobbins",
+  "followers": 13000000,
+  "image": null
+ },
+ {
+  "name": "Alex Cooper",
+  "slug": "alex-cooper",
+  "bio": "Host and founder of the hit podcast Call Her Daddy and the Unwell podcast network.",
+  "instagram": "alexandracooper",
+  "followers": 7700000,
+  "image": "img/alex-cooper.jpg"
+ },
+ {
+  "name": "Brittany Broski",
+  "slug": "brittany-broski",
+  "bio": "Internet personality who went viral in 2019 tasting kombucha; now a comedian, podcaster (Royal Court) and musician.",
+  "instagram": "brittany_broski",
+  "followers": 2300000,
+  "image": "img/brittany-broski.jpg"
+ },
+ {
+  "name": "Hilary Duff",
+  "slug": "hilary-duff",
+  "bio": "Actor and singer who found fame in Lizzie McGuire, later starring in Younger and How I Met Your Father.",
+  "instagram": "hilaryduff",
+  "followers": 28300000,
+  "image": "img/hilary-duff.jpg"
+ },
+ {
+  "name": "Paris Hilton",
+  "slug": "paris-hilton",
+  "bio": "Hotel heiress, DJ, businesswoman and reality TV pioneer, famous for The Simple Life and her media and fragrance empire.",
+  "instagram": "parishilton",
+  "followers": 26400000,
+  "image": "img/paris-hilton.jpg"
+ },
+ {
+  "name": "Larray",
+  "slug": "larray",
+  "bio": "Larri Merritt, a Vine-era creator turned TikTok star, known for comedy videos and his rapper and fashion crossover.",
+  "instagram": "larray",
+  "followers": 6300000,
+  "image": "img/larray.jpg"
+ },
+ {
+  "name": "Ashley Tisdale",
+  "slug": "ashley-tisdale",
+  "bio": "Actor, singer and beauty entrepreneur, known as Sharpay in High School Musical and founder of Being Frenshe.",
+  "instagram": "ashleytisdale",
+  "followers": 16000000,
+  "image": "img/ashley-tisdale.jpg"
+ },
+ {
+  "name": "Vanessa Hudgens",
+  "slug": "vanessa-hudgens",
+  "bio": "Actor and singer best known as Gabriella in High School Musical, also in Spring Breakers and The Princess Switch films.",
+  "instagram": "vanessahudgens",
+  "followers": 47600000,
+  "image": "img/vanessa-hudgens.jpg"
+ },
+ {
+  "name": "Jessica Simpson",
+  "slug": "jessica-simpson",
+  "bio": "Pop singer, actor and fashion mogul who starred in Newlyweds and built the Jessica Simpson Collection brand.",
+  "instagram": "jessicasimpson",
+  "followers": 6100000,
+  "image": "img/jessica-simpson.jpg"
+ },
+ {
+  "name": "Raven-Symoné",
+  "slug": "raven-symone",
+  "bio": "Child star of The Cosby Show and That's So Raven, later a co-host of The View and presenter of Raven's Home.",
+  "instagram": "ravensymone",
+  "followers": null,
+  "image": "img/raven-symone.jpg"
+ },
+ {
+  "name": "Jennette McCurdy",
+  "slug": "jennette-mccurdy",
+  "bio": "Former Nickelodeon star of iCarly and Sam & Cat, and author of the bestselling memoir I'm Glad My Mom Died.",
+  "instagram": "jennettemccurdy",
+  "followers": 7500000,
+  "image": "img/jennette-mccurdy.jpg"
+ },
+ {
+  "name": "Miranda Cosgrove",
+  "slug": "miranda-cosgrove",
+  "bio": "Actor and singer best known as Carly in iCarly and the voice of Margo in the Despicable Me films.",
+  "instagram": "mirandacosgrove",
+  "followers": 9400000,
+  "image": "img/miranda-cosgrove.jpg"
+ },
+ {
+  "name": "Kyle Richards",
+  "slug": "kyle-richards",
+  "bio": "Actress and Real Housewives of Beverly Hills mainstay since 2010, known for Halloween and her famous Hilton family ties.",
+  "instagram": "kylerichards18",
+  "followers": 4300000,
+  "image": "img/kyle-richards.jpg"
+ },
+ {
+  "name": "Lisa Rinna",
+  "slug": "lisa-rinna",
+  "bio": "US actress and TV host, ex-Days of Our Lives and Melrose Place, and a Real Housewives of Beverly Hills cast member for eight seasons.",
+  "instagram": "lisarinna",
+  "followers": 3900000,
+  "image": "img/lisa-rinna.jpg"
+ },
+ {
+  "name": "Scheana Shay",
+  "slug": "scheana-shay",
+  "bio": "Original Vanderpump Rules cast member, singer and podcaster, known for her SUR drama and 'Good as Gold' era.",
+  "instagram": "scheana",
+  "followers": 1700000,
+  "image": "img/scheana-shay.jpg"
+ },
+ {
+  "name": "Ariana Madix",
+  "slug": "ariana-madix",
+  "bio": "Vanderpump Rules star turned Dancing with the Stars winner and Broadway performer after the 2023 Scandoval storyline.",
+  "instagram": "arianamadix",
+  "followers": 3200000,
+  "image": "img/ariana-madix.jpg"
+ },
+ {
+  "name": "Rachel Bilson",
+  "slug": "rachel-bilson",
+  "bio": "American actress best known as Summer Roberts in The O.C. and Hart of Dixie, now hosting the Broad Ideas podcast.",
+  "instagram": "rachelbilson",
+  "followers": 1600000,
+  "image": "img/rachel-bilson.jpg"
+ },
+ {
+  "name": "Nicole Richie",
+  "slug": "nicole-richie",
+  "bio": "Actress, designer and Lionel Richie's daughter, famous for The Simple Life with Paris Hilton and the sitcom Great News.",
+  "instagram": "nicolerichie",
+  "followers": 4600000,
+  "image": "img/nicole-richie.jpg"
+ },
+ {
+  "name": "Jesse McCartney",
+  "slug": "jesse-mccartney",
+  "bio": "Former teen pop star behind 'Beautiful Soul' and 'Leavin'', and voice actor in Alvin and the Chipmunks and Teen Titans.",
+  "instagram": "jessemccartney",
+  "followers": 1000000,
+  "image": "img/jesse-mccartney.jpg"
+ },
+ {
+  "name": "Avril Lavigne",
+  "slug": "avril-lavigne",
+  "bio": "Canadian pop-punk singer behind 'Complicated' and 'Sk8er Boi', and one of the defining pop-punk voices of the 2000s.",
+  "instagram": "avrillavigne",
+  "followers": 14000000,
+  "image": "img/avril-lavigne.jpg"
+ },
+ {
+  "name": "Kesha",
+  "slug": "kesha",
+  "bio": "US pop singer-songwriter behind 'TiK ToK' and 'Praying', known for her party-pop hits and open advocacy on mental health.",
+  "instagram": "kesha",
+  "followers": 3760000,
+  "image": "img/kesha.jpg"
+ },
+ {
+  "name": "Snoop Dogg",
+  "slug": "snoop-dogg",
+  "bio": "Long Beach rapper and one of hip-hop's most recognisable figures, with hits like 'Drop It Like It's Hot' and a long TV and business career.",
+  "instagram": "snoopdogg",
+  "followers": 87000000,
+  "image": "img/snoop-dogg.jpg"
+ },
+ {
+  "name": "Kim Kardashian",
+  "slug": "kim-kardashian",
+  "bio": "Reality star turned SKIMS founder and law student, and the best-known face of Keeping Up with the Kardashians.",
+  "instagram": "kimkardashian",
+  "followers": 343700000,
+  "image": "img/kim-kardashian.jpg"
+ },
+ {
+  "name": "Khloé Kardashian",
+  "slug": "khloe-kardashian",
+  "bio": "Reality TV star, Good American co-founder and Kardashian sister, known for Keeping Up with the Kardashians and The Kardashians.",
+  "instagram": "khloekardashian",
+  "followers": 291200000,
+  "image": "img/khloe-kardashian.jpg"
+ },
+ {
+  "name": "Kris Jenner",
+  "slug": "kris-jenner",
+  "bio": "Momager of the Kardashian-Jenner empire and executive producer of Keeping Up with the Kardashians and The Kardashians.",
+  "instagram": "krisjenner",
+  "followers": 50200000,
+  "image": "img/kris-jenner.jpg"
+ },
+ {
+  "name": "Lisa Vanderpump",
+  "slug": "lisa-vanderpump",
+  "bio": "British-born restaurateur, Real Housewives of Beverly Hills star and Vanderpump Rules executive producer, with a famous love of animals.",
+  "instagram": "lisavanderpump",
+  "followers": 3100000,
+  "image": "img/lisa-vanderpump.jpg"
+ },
+ {
+  "name": "Charli XCX",
+  "slug": "charli-xcx",
+  "bio": "British pop artist behind the 2024 album Brat, whose 'brat summer' became a cultural moment; also known for 'Boom Clap'.",
+  "instagram": "charli_xcx",
+  "followers": 9300000,
+  "image": "img/charli-xcx.jpg"
+ },
+ {
+  "name": "Cara Delevingne",
+  "slug": "cara-delevingne",
+  "bio": "British model turned actress and activist, known for Burberry campaigns, Suicide Squad and Carnival Row.",
+  "instagram": "caradelevingne",
+  "followers": 38200000,
+  "image": "img/cara-delevingne.jpg"
+ },
+ {
+  "name": "Natasha Bedingfield",
+  "slug": "natasha-bedingfield",
+  "bio": "British singer-songwriter behind 'Unwritten' and 'Pocketful of Sunshine', and sister of Daniel Bedingfield.",
+  "instagram": "natashabedingfield",
+  "followers": null,
+  "image": "img/natasha-bedingfield.jpg"
+ },
+ {
+  "name": "Kate Beckinsale",
+  "slug": "kate-beckinsale",
+  "bio": "British actress known for Underworld, Pearl Harbor and Love & Friendship, and a long-running Instagram presence.",
+  "instagram": "katebeckinsale",
+  "followers": 5400000,
+  "image": "img/kate-beckinsale.jpg"
+ },
+ {
+  "name": "Simon Cowell",
+  "slug": "simon-cowell",
+  "bio": "British TV mogul and music executive behind Pop Idol, The X Factor and Britain's Got Talent, and creator of One Direction.",
+  "instagram": "simoncowell",
+  "followers": 2800000,
+  "image": "img/simon-cowell.jpg"
+ },
+ {
+  "name": "Sam Smith",
+  "slug": "sam-smith",
+  "bio": "British Grammy-winning singer behind 'Stay With Me' and 'Unholy', and an outspoken non-binary LGBTQ+ voice.",
+  "instagram": "samsmith",
+  "followers": 14100000,
+  "image": "img/sam-smith.jpg"
+ },
+ {
+  "name": "Jodie Turner-Smith",
+  "slug": "jodie-turner-smith",
+  "bio": "British-born actress and model known for Queen & Slim, Anne Boleyn and Star Wars: The Acolyte.",
+  "instagram": "jodiesmith",
+  "followers": null,
+  "image": "img/jodie-turner-smith.jpg"
+ },
+ {
+  "name": "Mischa Barton",
+  "slug": "mischa-barton",
+  "bio": "British-American actress best known as Marissa Cooper in The O.C., and a 2000s fashion-world fixture.",
+  "instagram": "mischabarton",
+  "followers": 480000,
+  "image": "img/mischa-barton.jpg"
+ },
+ {
+  "name": "Miss Rachel",
+  "slug": "miss-rachel",
+  "bio": "Rachel Accurso, the Ms Rachel of YouTube's hugely popular toddler learning videos and songs, with tens of millions of subscribers.",
+  "instagram": "msrachelforlittles",
+  "followers": 6100000,
+  "image": "img/miss-rachel.jpg"
+ },
+ {
+  "name": "Bretman Rock",
+  "slug": "bretman-rock",
+  "bio": "Filipino-American beauty and lifestyle creator from Hawaii, known for MTV's Following: Bretman Rock and Jackass Forever.",
+  "instagram": "bretmanrock",
+  "followers": 19100000,
+  "image": "img/bretman-rock.jpg"
+ },
+ {
+  "name": "Drew Afualo",
+  "slug": "drew-afualo",
+  "bio": "Outspoken TikTok creator and podcast host, known for calling out misogynistic trolls online.",
+  "instagram": "drewafualo",
+  "followers": 1400000,
+  "image": "img/drew-afualo.jpg"
+ },
+ {
+  "name": "Jay Shetty",
+  "slug": "jay-shetty",
+  "bio": "Former monk turned author and podcaster, host of On Purpose and author of Think Like a Monk.",
+  "instagram": "jayshetty",
+  "followers": 18900000,
+  "image": "img/jay-shetty.jpg"
+ },
+ {
+  "name": "Danny Gonzalez",
+  "slug": "danny-gonzalez",
+  "bio": "American YouTuber and comedian known for deadpan, absurdist video essays and sketches, plus the podcast Danny Gonzalez & Friends.",
+  "instagram": "dannygonzalez",
+  "followers": 1221420,
+  "image": "img/danny-gonzalez.jpg"
+ },
+ {
+  "name": "Dylan Mulvaney",
+  "slug": "dylan-mulvaney",
+  "bio": "American actor and TikTok creator who rose to fame with her 'Days of Girlhood' series documenting her transition; hosts The Dylan Hour podcast.",
+  "instagram": "dylanmulvaney",
+  "followers": 1534317,
+  "image": "img/dylan-mulvaney.jpg"
+ },
+ {
+  "name": "Brooke Schofield",
+  "slug": "brooke-schofield",
+  "bio": "American creator and podcaster, co-host of Brooke & Connor Make a Podcast and former MTV Ex on the Beach star.",
+  "instagram": "brookeschofield",
+  "followers": 811000,
+  "image": "img/brooke-schofield.jpg"
+ },
+ {
+  "name": "Tinx",
+  "slug": "tinx",
+  "bio": "Christina Najjar, the TikTok 'big sister' known for dating and life advice, author of The Shit No One Tells You... and host of a podcast.",
+  "instagram": "tinx",
+  "followers": 563000,
+  "image": null
+ },
+ {
+  "name": "Keke Palmer",
+  "slug": "keke-palmer",
+  "bio": "American actor, singer and host, known for Akeelah and the Bee, Nope, Hustlers and her viral social media presence.",
+  "instagram": "keke",
+  "followers": 15000000,
+  "image": "img/keke-palmer.jpg"
+ },
+ {
+  "name": "Halle Bailey",
+  "slug": "halle-bailey",
+  "bio": "American singer and actor, half of duo Chloe x Halle and star of Disney's live-action The Little Mermaid.",
+  "instagram": "hallebailey",
+  "followers": 8833732,
+  "image": "img/halle-bailey.jpg"
+ },
+ {
+  "name": "Doja Cat",
+  "slug": "doja-cat",
+  "bio": "American rapper and singer behind hits like Say So and Paint the Town Red, a multiple Grammy winner.",
+  "instagram": "dojacat",
+  "followers": 24300000,
+  "image": "img/doja-cat.jpg"
+ },
+ {
+  "name": "Kehlani",
+  "slug": "kehlani",
+  "bio": "American R&B singer-songwriter and Grammy winner, known for Honey, Nights Like This and the album Crash.",
+  "instagram": "kehlani",
+  "followers": 17000000,
+  "image": "img/kehlani.jpg"
+ },
+ {
+  "name": "Dax Shepard",
+  "slug": "dax-shepard",
+  "bio": "American actor and host of the Armchair Expert podcast, known for Parenthood and Punk'd.",
+  "instagram": "daxshepard",
+  "followers": 3400000,
+  "image": "img/dax-shepard.jpg"
+ },
+ {
+  "name": "Chelsea Handler",
+  "slug": "chelsea-handler",
+  "bio": "American comedian, author and former talk show host, known for Chelsea Lately and her Netflix series.",
+  "instagram": "chelseahandler",
+  "followers": 3900000,
+  "image": "img/chelsea-handler.jpg"
+ },
+ {
+  "name": "Bunnie XO",
+  "slug": "bunnie-xo",
+  "bio": "American podcaster and TV personality, co-host of the Jeff and Bunnie Show with husband Jeff Hughes.",
+  "instagram": "bunniexo",
+  "followers": null,
+  "image": "img/bunnie-xo.jpg"
+ },
+ {
+  "name": "Nathan Fielder",
+  "slug": "nathan-fielder",
+  "bio": "Canadian comedian and creator of Nathan for You, The Rehearsal and The Curse.",
+  "instagram": "nathanfielder",
+  "followers": null,
+  "image": "img/nathan-fielder.jpg"
+ },
+ {
+  "name": "Sacha Baron Cohen",
+  "slug": "sacha-baron-cohen",
+  "bio": "British comedian and actor behind Ali G, Borat and Bruno; creator of Who Is America?",
+  "instagram": "sachabaroncohen",
+  "followers": 500000,
+  "image": "img/sacha-baron-cohen.jpg"
+ },
+ {
+  "name": "Tim Robinson",
+  "slug": "tim-robinson",
+  "bio": "American comedian and former SNL writer, co-creator and star of Netflix sketch series I Think You Should Leave.",
+  "instagram": "timrobinson",
+  "followers": null,
+  "image": null
+ },
+ {
+  "name": "Eric Andre",
+  "slug": "eric-andre",
+  "bio": "American comedian and host of the anarchic Eric Andre Show, also known for his stand-up and film roles.",
+  "instagram": "ericandre",
+  "followers": 1500000,
+  "image": "img/eric-andre.jpg"
+ },
+ {
+  "name": "Bo Burnham",
+  "slug": "bo-burnham",
+  "bio": "American comedian, musician and director, known for the Netflix special Inside and the film Eighth Grade.",
+  "instagram": "boburnham",
+  "followers": 1800000,
+  "image": "img/bo-burnham.jpg"
+ },
+ {
+  "name": "Hannah Einbinder",
+  "slug": "hannah-einbinder",
+  "bio": "American stand-up comedian and Emmy-winning actor, co-star of Max's Hacks.",
+  "instagram": "hannaheinbinder",
+  "followers": 1027516,
+  "image": "img/hannah-einbinder.jpg"
+ },
+ {
+  "name": "Demi Adejuyigbe",
+  "slug": "demi-adejuyigbe",
+  "bio": "American comedian and writer, a Good Place writer known for his annual viral September 21st dance videos.",
+  "instagram": "electrolemon",
+  "followers": 83300,
+  "image": "img/demi-adejuyigbe.jpg"
+ },
+ {
+  "name": "Christina Aguilera",
+  "slug": "christina-aguilera",
+  "bio": "American pop singer with multiple Grammy wins, known for Genie in a Bottle, Beautiful and a judge on The Voice.",
+  "instagram": "xtina",
+  "followers": 10300000,
+  "image": "img/christina-aguilera.jpg"
+ },
+ {
+  "name": "Julianne Hough",
+  "slug": "julianne-hough",
+  "bio": "American dancer, actor and TV host, a two-time Dancing with the Stars champion and former judge.",
+  "instagram": "juleshough",
+  "followers": 5300000,
+  "image": "img/julianne-hough.jpg"
+ },
+ {
+  "name": "Derek Hough",
+  "slug": "derek-hough",
+  "bio": "American dancer, choreographer and TV host, six-time Dancing with the Stars champion and judge.",
+  "instagram": "derekhough",
+  "followers": 3800000,
+  "image": "img/derek-hough.jpg"
+ },
+ {
+  "name": "Mandy Moore",
+  "slug": "mandy-moore",
+  "bio": "American singer and actor, known for A Walk to Remember and starring in This Is Us.",
+  "instagram": "mandymooremm",
+  "followers": 5381690,
+  "image": "img/mandy-moore.jpg"
+ },
+ {
+  "name": "Emma Roberts",
+  "slug": "emma-roberts",
+  "bio": "American actor known for Nickelodeon's Unfabulous, Scream Queens and American Horror Story.",
+  "instagram": "emmaroberts",
+  "followers": 19800000,
+  "image": "img/emma-roberts.jpg"
+ },
+ {
+  "name": "Selena Gomez",
+  "slug": "selena-gomez",
+  "bio": "American singer, actor and producer, known for Wizards of Waverly Place, Only Murders in the Building and Rare Beauty.",
+  "instagram": "selenagomez",
+  "followers": 402200000,
+  "image": "img/selena-gomez.jpg"
+ },
+ {
+  "name": "Demi Lovato",
+  "slug": "demi-lovato",
+  "bio": "American singer and actor, known for Camp Rock, Sorry Not Sorry and the album Holy Fvck.",
+  "instagram": "ddlovato",
+  "followers": 147400000,
+  "image": "img/demi-lovato.jpg"
+ },
+ {
+  "name": "Miley Cyrus",
+  "slug": "miley-cyrus",
+  "bio": "American singer and actor, former Disney star of Hannah Montana, known for Wrecking Ball and Flowers.",
+  "instagram": "mileycyrus",
+  "followers": 205345110,
+  "image": "img/miley-cyrus.jpg"
+ },
+ {
+  "name": "Elizabeth Hurley",
+  "slug": "elizabeth-hurley",
+  "bio": "British actor and model, famous for Bedazzled and Austin Powers, and now a swimwear designer with a big Instagram following.",
+  "instagram": "elizabethhurley1",
+  "followers": 3200000,
+  "image": "img/elizabeth-hurley.jpg"
+ },
+ {
+  "name": "Joe Jonas",
+  "slug": "joe-jonas",
+  "bio": "Singer and guitarist of the Jonas Brothers and frontman of DNCE, with hits like Sucker and Cake by the Ocean.",
+  "instagram": "joejonas",
+  "followers": 12500000,
+  "image": "img/joe-jonas.jpg"
+ },
+ {
+  "name": "Nick Jonas",
+  "slug": "nick-jonas",
+  "bio": "Singer, songwriter and actor: youngest Jonas Brother, solo artist (Jealous), and a judge on The Voice.",
+  "instagram": "nickjonas",
+  "followers": 34800000,
+  "image": "img/nick-jonas.jpg"
+ },
+ {
+  "name": "Zac Efron",
+  "slug": "zac-efron",
+  "bio": "American actor who rose to fame in High School Musical, then The Greatest Showman, Baywatch and The Iron Claw.",
+  "instagram": "zacefron",
+  "followers": 57400000,
+  "image": "img/zac-efron.jpg"
+ },
+ {
+  "name": "Josh Peck",
+  "slug": "josh-peck",
+  "bio": "Actor who starred in Nickelodeon's Drake & Josh, later in Mike & Molly and as Grover in Grandfathered; now a podcaster and author.",
+  "instagram": "shuapeck",
+  "followers": 16600000,
+  "image": "img/josh-peck.jpg"
+ },
+ {
+  "name": "Dylan Sprouse",
+  "slug": "dylan-sprouse",
+  "bio": "Actor and twin of Cole Sprouse, co-star of Disney's The Suite Life of Zack & Cody and later of the film After Everything.",
+  "instagram": "dylansprouse",
+  "followers": 8800000,
+  "image": "img/dylan-sprouse.jpg"
+ },
+ {
+  "name": "Cole Sprouse",
+  "slug": "cole-sprouse",
+  "bio": "Actor and photographer, twin of Dylan; The Suite Life of Zack & Cody child star who became Jughead in Riverdale.",
+  "instagram": "colesprouse",
+  "followers": 28100000,
+  "image": "img/cole-sprouse.jpg"
+ },
+ {
+  "name": "Debby Ryan",
+  "slug": "debby-ryan",
+  "bio": "Actor and singer best known as Bailey in Disney's The Suite Life on Deck and the lead in Jessie, later Insatiable.",
+  "instagram": "debbyryan",
+  "followers": 14700000,
+  "image": "img/debby-ryan.jpg"
+ },
+ {
+  "name": "Bella Thorne",
+  "slug": "bella-thorne",
+  "bio": "Actor, singer and director who rose through Disney's Shake It Up, later films like The Duff and Midnight Sun.",
+  "instagram": "bellathorne",
+  "followers": 22200000,
+  "image": "img/bella-thorne.jpg"
+ },
+ {
+  "name": "Elizabeth Berkley",
+  "slug": "elizabeth-berkley",
+  "bio": "American actor best known as Jessie Spano in Saved by the Bell and as the lead in the 1995 film Showgirls.",
+  "instagram": "elizabethberkley",
+  "followers": null,
+  "image": "img/elizabeth-berkley.jpg"
+ },
+ {
+  "name": "Pamela Anderson",
+  "slug": "pamela-anderson",
+  "bio": "Canadian-American actor and model, a Baywatch icon and Playboy cover star, recently acclaimed for The Last Showgirl.",
+  "instagram": "pamelaanderson",
+  "followers": null,
+  "image": "img/pamela-anderson.jpg"
+ },
+ {
+  "name": "Chrissy Teigen",
+  "slug": "chrissy-teigen",
+  "bio": "Model, cookbook author and TV personality, known for Lip Sync Battle, Cravings and her candid social media presence.",
+  "instagram": "chrissyteigen",
+  "followers": 39300000,
+  "image": "img/chrissy-teigen.jpg"
+ },
+ {
+  "name": "Kourtney Kardashian",
+  "slug": "kourtney-kardashian",
+  "bio": "Reality star from Keeping Up with the Kardashians and The Kardashians, and founder of wellness brand Lemme.",
+  "instagram": "kourtneykardash",
+  "followers": 208900000,
+  "image": "img/kourtney-kardashian.jpg"
+ },
+ {
+  "name": "Scott Disick",
+  "slug": "scott-disick",
+  "bio": "Reality TV personality, a fixture of Keeping Up with the Kardashians and its spin-offs.",
+  "instagram": "letthelordbewithyou",
+  "followers": 27200000,
+  "image": "img/scott-disick.jpg"
+ },
+ {
+  "name": "Noah Beck",
+  "slug": "noah-beck",
+  "bio": "TikTok star and footballer-turned-influencer, known for his huge social following and dating-show appearances.",
+  "instagram": "noahbeck",
+  "followers": 7500000,
+  "image": "img/noah-beck.jpg"
+ },
+ {
+  "name": "Ian Hecox",
+  "slug": "ian-hecox",
+  "bio": "Co-founder of Smosh, one of YouTube's earliest and biggest comedy channels, with a long run of sketches and games videos.",
+  "instagram": "ianh",
+  "followers": null,
+  "image": "img/ian-hecox.jpg"
+ },
+ {
+  "name": "Courtney Miller",
+  "slug": "courtney-miller",
+  "bio": "Comedian and Smosh cast member, known for sketches and Smosh Summer Games.",
+  "instagram": "co_mill",
+  "followers": 1300000,
+  "image": null
+ },
+ {
+  "name": "Nikki Glaser",
+  "slug": "nikki-glaser",
+  "bio": "US stand-up comedian, host of the Nikki Glaser Podcast and Netflix roast star, hosted the Golden Globes.",
+  "instagram": "nikkiglaser",
+  "followers": 1390000,
+  "image": "img/nikki-glaser.jpg"
+ },
+ {
+  "name": "Markiplier",
+  "slug": "markiplier",
+  "bio": "YouTuber Mark Fischbach, a gaming and horror-game veteran who moved into film with Iron Lung.",
+  "instagram": "markiplier",
+  "followers": 12500000,
+  "image": "img/markiplier.jpg"
+ },
+ {
+  "name": "Meghan Trainor",
+  "slug": "meghan-trainor",
+  "bio": "Pop singer-songwriter behind All About That Bass and Made You Look, and a podcast host.",
+  "instagram": "meghantrainor",
+  "followers": 17400000,
+  "image": "img/meghan-trainor.jpg"
+ },
+ {
+  "name": "Dove Cameron",
+  "slug": "dove-cameron",
+  "bio": "Actor and singer who starred in Liv and Maddie and Descendants, with the hit Boyfriend.",
+  "instagram": "dovecameron",
+  "followers": 47000000,
+  "image": "img/dove-cameron.jpg"
+ },
+ {
+  "name": "Bella Poarch",
+  "slug": "bella-poarch",
+  "bio": "Filipino-American TikTok star with one of the platform's most-liked videos, now a singer (Build a Bitch).",
+  "instagram": "bellapoarch",
+  "followers": 11000000,
+  "image": "img/bella-poarch.jpg"
+ },
+ {
+  "name": "Rebecca Black",
+  "slug": "rebecca-black",
+  "bio": "Singer whose 2011 viral hit Friday made her an internet legend, now a pop and hyperpop artist.",
+  "instagram": "msrebeccablack",
+  "followers": 1000000,
+  "image": "img/rebecca-black.jpg"
+ },
+ {
+  "name": "Taylor Tomlinson",
+  "slug": "taylor-tomlinson",
+  "bio": "US stand-up comedian, former host of CBS's After Midnight and Netflix specials like Look at You.",
+  "instagram": "taylortomlinson",
+  "followers": 3300000,
+  "image": "img/taylor-tomlinson.jpg"
+ },
+ {
+  "name": "Bobby Lee",
+  "slug": "bobby-lee",
+  "bio": "US stand-up comedian and former MADtv cast member, co-host of the TigerBelly podcast.",
+  "instagram": "bobbyleelive",
+  "followers": 1800000,
+  "image": "img/bobby-lee.jpg"
+ },
+ {
+  "name": "Kristen Bell",
+  "slug": "kristen-bell",
+  "bio": "Actor best known for Veronica Mars, Gossip Girl narration, The Good Place and voicing Anna in Frozen.",
+  "instagram": "kristenanniebell",
+  "followers": 15800000,
+  "image": "img/kristen-bell.jpg"
+ },
+ {
+  "name": "Dan Levy",
+  "slug": "dan-levy",
+  "bio": "Canadian actor, writer and director who co-created and starred in Schitt's Creek, winning multiple Emmys, and later made Good Grief and Happy Place.",
+  "instagram": "instadanjlevy",
+  "followers": 5000000,
+  "image": null
+ },
+ {
+  "name": "Megan Fox",
+  "slug": "megan-fox",
+  "bio": "American actress known for Transformers and Jennifer's Body, and a constant tabloid and fashion fixture.",
+  "instagram": "meganfox",
+  "followers": 24000000,
+  "image": "img/megan-fox.jpg"
+ },
+ {
+  "name": "Lily Collins",
+  "slug": "lily-collins",
+  "bio": "British-American actress best known as Emily in Netflix's Emily in Paris, also seen in Mank and To the Bone.",
+  "instagram": "lilyjcollins",
+  "followers": 28300000,
+  "image": "img/lily-collins.jpg"
+ },
+ {
+  "name": "Louis Tomlinson",
+  "slug": "louis-tomlinson",
+  "bio": "One Direction singer from Doncaster turned solo artist, with Walls and Faith in the Future behind him and a huge touring fanbase.",
+  "instagram": "louist91",
+  "followers": 18600000,
+  "image": "img/louis-tomlinson.jpg"
+ },
+ {
+  "name": "Florence Pugh",
+  "slug": "florence-pugh",
+  "bio": "Oxfordshire-born Oscar-nominated actress from Little Women, Midsommar, Oppenheimer and Marvel's Black Widow.",
+  "instagram": "florencepugh",
+  "followers": 11100000,
+  "image": "img/florence-pugh.jpg"
+ },
+ {
+  "name": "Ed Westwick",
+  "slug": "ed-westwick",
+  "bio": "London-born actor best known as Chuck Bass in Gossip Girl, also in Wicked City and White Gold.",
+  "instagram": "edwestwick",
+  "followers": 10700000,
+  "image": "img/ed-westwick.jpg"
+ },
+ {
+  "name": "Rosie Huntington-Whiteley",
+  "slug": "rosie-huntington-whiteley",
+  "bio": "Devon-born model and actress, former Victoria's Secret Angel, who appeared in Transformers: Dark of the Moon and founded the Rose Inc beauty brand.",
+  "instagram": "rosiehw",
+  "followers": 20500000,
+  "image": "img/rosie-huntington-whiteley.jpg"
+ },
+ {
+  "name": "Jason Statham",
+  "slug": "jason-statham",
+  "bio": "British action star from Derbyshire and former Olympic diver, known for The Transporter, the Fast & Furious films and The Meg.",
+  "instagram": "jasonstatham",
+  "followers": 46100000,
+  "image": "img/jason-statham.jpg"
+ },
+ {
+  "name": "Amanda Seyfried",
+  "slug": "amanda-seyfried",
+  "bio": "American actress known for Mamma Mia!, Mean Girls and Les Mis, who won an Emmy for The Dropout.",
+  "instagram": "mingey",
+  "followers": 7000000,
+  "image": "img/amanda-seyfried.jpg"
+ },
+ {
+  "name": "Zach King",
+  "slug": "zach-king",
+  "bio": "American digital illusionist famous for magic-trick short videos on TikTok, Instagram and YouTube, a Guinness record holder for TikTok followers.",
+  "instagram": "zachking",
+  "followers": 32000000,
+  "image": "img/zach-king.jpg"
+ },
+ {
+  "name": "Benny Blanco",
+  "slug": "benny-blanco",
+  "bio": "American record producer behind hits for Ed Sheeran, Justin Bieber and Rihanna, and a cooking-show host; married to Selena Gomez.",
+  "instagram": "itsbennyblanco",
+  "followers": null,
+  "image": "img/benny-blanco.jpg"
+ },
+ {
+  "name": "Ryan Trahan",
+  "slug": "ryan-trahan",
+  "bio": "American YouTuber known for challenge videos and charity fundraising stunts.",
+  "instagram": "ryantrahan",
+  "followers": 3300000,
+  "image": "img/ryan-trahan.jpg"
+ },
+ {
+  "name": "Airrack",
+  "slug": "airrack",
+  "bio": "American YouTuber Eric Decker, known for big-budget stunts, challenges and viral videos.",
+  "instagram": "airrack",
+  "followers": 1200000,
+  "image": "img/airrack.jpg"
+ },
+ {
+  "name": "Lizzo",
+  "slug": "lizzo",
+  "bio": "Grammy-winning American singer, rapper and flautist behind Juice and About Damn Time, known for body-positivity advocacy.",
+  "instagram": "lizzobeeating",
+  "followers": 11200000,
+  "image": "img/lizzo.jpg"
+ },
+ {
+  "name": "Kat Dennings",
+  "slug": "kat-dennings",
+  "bio": "American actress best known as Max in 2 Broke Girls and Darcy in Marvel's Thor films.",
+  "instagram": "katdenningsss",
+  "followers": 6500000,
+  "image": "img/kat-dennings.jpg"
+ },
+ {
+  "name": "Ashley Benson",
+  "slug": "ashley-benson",
+  "bio": "American actress best known as Hanna in Pretty Little Liars, also in Spring Breakers.",
+  "instagram": "ashleybenson",
+  "followers": 22200000,
+  "image": "img/ashley-benson.jpg"
+ },
+ {
+  "name": "Heidi Klum",
+  "slug": "heidi-klum",
+  "bio": "German-American supermodel and TV host, long-time Project Runway presenter and a judge on America's Got Talent.",
+  "instagram": "heidiklum",
+  "followers": 13000000,
+  "image": "img/heidi-klum.jpg"
+ },
+ {
+  "name": "Whitney Leavitt",
+  "slug": "whitney-leavitt",
+  "bio": "American reality TV star and TikToker, best known as a cast member of Hulu's The Secret Lives of Mormon Wives.",
+  "instagram": "whitleavitt",
+  "followers": 2000000,
+  "image": "img/whitney-leavitt.jpg"
+ },
+ {
+  "name": "Jennifer Garner",
+  "slug": "jennifer-garner",
+  "bio": "American actress known for Alias, 13 Going on 30 and Juno, and founder of the organic food brand Once Upon a Farm.",
+  "instagram": "jennifer.garner",
+  "followers": 17200000,
+  "image": "img/jennifer-garner.jpg"
+ },
+ {
+  "name": "Rylee Arnold",
+  "slug": "rylee-arnold",
+  "bio": "American ballroom dancer and professional on Dancing with the Stars, who partnered Olympic gymnast Stephen Nedoroscik on season 33.",
+  "instagram": "ryleearnold1",
+  "followers": 2000000,
+  "image": "img/rylee-arnold.jpg"
+ },
+ {
+  "name": "Kendall Vertes",
+  "slug": "kendall-vertes",
+  "bio": "American dancer and content creator who rose to fame on TikTok and Instagram,.",
+  "instagram": "kendallvertes",
+  "followers": 10500000,
+  "image": null
+ },
+ {
+  "name": "Rachel Sennott",
+  "slug": "rachel-sennott",
+  "bio": "American comedian and actress from Shiva Baby, Bottoms and I Used to Be Funny, with a big online following.",
+  "instagram": "treaclychild",
+  "followers": 1300000,
+  "image": "img/rachel-sennott.jpg"
+ }
+]

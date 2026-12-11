@@ -1,0 +1,7 @@
+{
+  "name": "guest-swipe",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": true,
+  "kv_namespaces": [{ "binding": "VOTES", "id": "c76b4294308f438c91165632a7c83db3" }]
+}
