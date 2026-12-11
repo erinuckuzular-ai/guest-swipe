@@ -100,6 +100,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--yellow);outline
   <h1>Master view</h1>
   <p id="mMeta" style="margin:0;opacity:.75"></p>
   <div class="tabs" id="tabs"></div>
+  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><button id="mCopy" class="btn">Copy yes list</button><span id="mCopied" style="opacity:.8" role="status"></span></div>
+  <textarea id="mText" class="field" rows="5" readonly style="display:none;font-size:.95rem" aria-label="Yes list"></textarea>
   <div class="list" id="mlist"></div>
   <button id="mOut" class="link">Sign out</button>
 </section>
@@ -211,7 +213,7 @@ $('review').onclick = () => { queue = order(voter); history = []; show('swipe');
 $('other').onclick = () => { $('nm').value = ''; show('start'); };
 
 /* master */
-let results = null, seg = 'All';
+let results = null, seg = 'All', rows_now = [];
 $('toMaster').onclick = () => { $('mErr').textContent = ''; show('mlogin'); $('code').focus(); };
 $('mBack').onclick = () => show('start');
 $('mGo').onclick = loadMaster; $('code').addEventListener('keydown', e => { if (e.key === 'Enter') loadMaster(); });
@@ -223,6 +225,13 @@ async function loadMaster(){
     results = (await r.json()).voters || []; seg = 'All'; show('master'); drawMaster();
   } catch { $('mErr').textContent = 'Couldn\'t reach the server. Check your connection.'; }
 }
+$('mCopy').onclick = async () => {
+  const text = rows_now.filter(r => r.likers.length).map(r => r.g.name).join('\n');
+  const ta = $('mText'); ta.value = text;
+  if (!text) { $('mCopied').textContent = 'No yeses to copy yet.'; return; }
+  try { await navigator.clipboard.writeText(text); $('mCopied').textContent = 'Copied ' + text.split('\n').length + ' names'; ta.style.display = 'none'; }
+  catch { ta.style.display = 'block'; ta.focus(); ta.select(); $('mCopied').textContent = 'Select all and copy:'; }
+};
 $('mOut').onclick = () => { results = null; $('code').value = ''; show('start'); };
 function drawMaster(){
   const names = results.map(v => v.name).sort((a, b) => a.localeCompare(b));
@@ -236,6 +245,7 @@ function drawMaster(){
     return { g, likers, nopers };
   }).filter(r => seg === 'All' ? r.likers.length + r.nopers > 0 : r.likers.length > 0)
     .sort((a, b) => b.likers.length - a.likers.length || a.nopers - b.nopers || a.g.name.localeCompare(b.g.name));
+  rows_now = rows; $('mCopied').textContent = ''; $('mText').style.display = 'none';
   $('mlist').innerHTML = rows.length ? rows.map(({ g, likers, nopers }) => `<div class="row">${g.image ? `<img src="${esc(g.image)}" alt="">` : `<div class="ph">${esc(g.name[0])}</div>`}<div class="t"><b>${esc(g.name)}</b><small>${likers.length ? 'Yes: ' + esc(likers.join(', ')) : 'No yeses yet'}${seg === 'All' && nopers ? ' · ' + nopers + ' no' : ''}</small></div><div class="score">${likers.length}</div></div>`).join('') : '<p style="opacity:.7">No votes yet.</p>';
 }
 
